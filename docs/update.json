@@ -1,0 +1,8 @@
+{
+  "version": "0.3.0",
+  "versionCode": 4,
+  "apk": "https://github.com/justningjx/HarmonyAOS/releases/download/v0.3.0/harmony-aos-0.3.0.apk",
+  "size": 21344359,
+  "sha256": "d33f9f5cbf95f34c72f5876b73d9c66c48f24e430b1faa58a95ac8202f6877a7",
+  "notes": "## 简体中文\nHarmonyAOS 首版：基于 Droidmony 最新主线改名，容器可删除，应用内自动升级。\n### 新功能\n- 容器列表直接删除容器\n- 应用内检查、下载、校验并安装升级\n- 鸿蒙风格原创图标\n"
+}
