@@ -4,10 +4,10 @@
 <body><main>
 <svg class="ring" viewBox="0 0 108 108"><path d="M54 20 A34 34 0 0 1 83 38" fill="none" stroke="#2e7cf6" stroke-width="9" stroke-linecap="round"/><path d="M88 54 A34 34 0 0 1 70 83" fill="none" stroke="#7b5cff" stroke-width="9" stroke-linecap="round"/><path d="M54 88 A34 34 0 0 1 25 70" fill="none" stroke="#19c2d8" stroke-width="9" stroke-linecap="round"/><path d="M20 54 A34 34 0 0 1 38 25" fill="none" stroke="#ff7a59" stroke-width="9" stroke-linecap="round"/><path d="M42 38h7v13h10V38h7v32h-7V57H49v13h-7z" fill="#fff"/></svg>
 <h1>HarmonyAOS</h1><p class="sub">在安卓平板和手机上运行鸿蒙7，无需 Root，不用虚拟机。小米14寸平板大屏适配，默认 MateBook 桌面版容器，键盘、鼠标、触控笔可用。</p>
-<div class="card"><h2>下载最新版</h2><p id="ver">正在读取最新版本…</p><p><a class="btn" id="dl" href="https://github.com/justningjx/HarmonyAOS/releases/latest">下载 HarmonyAOS APK</a></p><p>SHA-256：<code id="sha">—</code></p><p>装好后应用内自动检查升级：设置里点检查更新，下载和安装都在应用内完成，不跳转浏览器。</p></div>
+<div class="card"><h2>下载最新版</h2><p id="ver">正在读取最新版本…</p><p><a class="btn" id="dl" href="https://github.com/justningjx/HarmonyAOS/releases/latest">下载 HarmonyAOS APK</a></p></div>
 <div class="card"><h2>功能</h2><ul><li>手机版（Pura 70 Pro+）与桌面版（MateBook Pro）双容器，可创建、复制、删除</li><li>应用一键安装：开源鸿蒙应用清单 + 导入本地 .hap</li><li>局域网联动：与华为手机互传文件照片、剪贴板同步、通知转发</li><li>GPU 渲染、声音、相机、Wi-Fi 同步</li></ul>
 <p>说明：鸿蒙商店下载需要华为真机专属证书，非华为硬件无法下载，请用 .hap 安装包。华为账号可登录。Mate90 固件暂无公开完整包直链且上游未适配测试，手机版暂保留 Pura 70 Pro+ 固件。</p></div>
 <div class="card"><h2>要求</h2><p>骁龙芯片（Adreno 显卡）、Android 12+、内核 4.19+。手机版容器约需 13GB 空间，桌面版约 22GB。固件创建容器时从华为服务器下载。</p>
 <p>HarmonyAOS 基于开源项目 <a href="https://github.com/NarYuki/Droidmony">Droidmony</a>（NarYuki 及贡献者），以 AGPL-3.0 发布。图标为鸿蒙风格原创设计，非华为商标原图。HarmonyAOS 与华为无关联，未获华为认可。源码：<a href="https://github.com/justningjx/HarmonyAOS">github.com/justningjx/HarmonyAOS</a></p></div>
-<script>fetch('update.json').then(r=>r.json()).then(u=>{document.getElementById('ver').textContent='最新版 v'+u.version+'（约 '+(u.size/1048576).toFixed(1)+' MB）';document.getElementById('dl').href=u.apk;document.getElementById('sha').textContent=u.sha256}).catch(()=>{})</script>
+<script>fetch('update.json').then(r=>r.json()).then(u=>{document.getElementById('ver').textContent='最新版 v'+u.version+'（约 '+(u.size/1048576).toFixed(1)+' MB）';document.getElementById('dl').href=u.apk}).catch(()=>{})</script>
 </main></body></html>
