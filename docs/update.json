@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "versionCode": 4,
-  "apk": "https://github.com/justningjx/HarmonyAOS/releases/download/v0.3.0/harmony-aos-0.3.0.apk",
-  "size": 21344359,
-  "sha256": "d33f9f5cbf95f34c72f5876b73d9c66c48f24e430b1faa58a95ac8202f6877a7",
-  "notes": "## 简体中文\nHarmonyAOS 首版：基于 Droidmony 最新主线改名，容器可删除，应用内自动升级。\n### 新功能\n- 容器列表直接删除容器\n- 应用内检查、下载、校验并安装升级\n- 鸿蒙风格原创图标\n"
+  "version": "0.3.1",
+  "versionCode": 5,
+  "apk": "https://github.com/justningjx/HarmonyAOS/releases/download/v0.3.1/harmony-aos-0.3.1.apk",
+  "size": 21327035,
+  "sha256": "a109f93600664e69d14ba546f65e820fb6d9422c14bccd30401c7b34e54ce558",
+  "notes": "## 简体中文\nHarmonyAOS v0.3.1：修复启动容器闪退，界面重做为鸿蒙7浅色沉浸光感。\n### 更新\n- 修复与底层库版本不一致导致的闪退\n- 浅色沉浸光感背景、毛玻璃卡片、圆角胶囊按钮\n"
 }
